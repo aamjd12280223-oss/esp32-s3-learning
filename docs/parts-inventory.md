@@ -1,7 +1,7 @@
 # 零件清单
 
 ## 主板与显示
-- ESP32-S3 主板 x1（具体型号待确认）
+- ESP32-S3 主板 x1（已确认：N16R8，16MB Flash + 8MB PSRAM，双 USB-C，板载 RGB 灯 GPIO48；宽版，针脚占满面包板 a-j 列，实验用杜邦线引出；Arduino IDE 选 ESP32S3 Dev Module，Flash QIO / 16MB / PSRAM OPI，端口 COM5）
 - Arduino UNO 主板 x1（备用）
 - OLED 屏 0.96/1.3 寸 x1（驱动型号待确认）
 - 1 位数码管 x1
