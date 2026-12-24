@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+*.log
+.DS_Store
+# 永远不要提交密钥、订阅链接、账号密码
+*.key
+.env
+secrets.*
